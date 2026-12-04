@@ -3,7 +3,7 @@
     "titre": "Veille reglementaire et juridique - Boetie Capital Invest",
     "schema_version": "1.0",
     "avertissement": "Ce fichier est le jeu de donnees de la plateforme de veille BCI. Les elements portant \"donnee_fictive\": true sont des EXEMPLES FICTIFS fournis uniquement pour demontrer la mise en page de la plateforme : ils doivent etre supprimes ou remplaces par de vrais elements avant toute utilisation en production. Ne jamais s'appuyer sur leur contenu pour une decision de conformite.",
-    "derniere_generation_automatique": "2026-11-27"
+    "derniere_generation_automatique": "2026-12-04"
   },
   "elements": [
     {
@@ -1033,7 +1033,7 @@
     {
       "id": "AUTO-B95A78327E",
       "titre": "ESMA streamlines several Q&As as part of simplification efforts",
-      "date_publication": "2026-11-27",
+      "date_publication": "2026-12-04",
       "autorite": "ESMA",
       "type_acte": null,
       "domaines": [
@@ -1051,7 +1051,7 @@
       "procedures_impactees": [],
       "lien_source": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts",
       "date_ajout": "2026-10-30",
-      "date_maj": "2026-11-27",
+      "date_maj": "2026-12-04",
       "resume_valide": false,
       "origine": "automatique"
     },
@@ -1368,6 +1368,57 @@
       "lien_source": "https://www.amf-france.org/fr/actualites-publications/actualites/encadrement-de-lunivers-dinvestissement-de-lassurance-vie-et-du-plan-depargne-retraite#xts=607212&at_medium=RSS feeds&at_campaign=Actualités&type=RSS",
       "date_ajout": "2026-11-27",
       "date_maj": "2026-11-27",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-A977CFE9A4",
+      "titre": "CELEX:52026AE2281: Avis du Comité économique et social européen — Proposition de règlement du Parlement européen et du Conseil relatif au réseau d’information sur la durabilité des exploitations agricoles (texte codifié) [COM(2026) 0413 final — 2026/0229(COD)]",
+      "date_publication": "2026-12-03",
+      "autorite": "EUR-Lex",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026AE2281",
+      "date_ajout": "2026-12-04",
+      "date_maj": "2026-12-04",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-41D64E1CAC",
+      "titre": "ESMA and national authorities to examine the use of AI in investment services",
+      "date_publication": "2026-12-04",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "CIF / MiFID II",
+        "demarchage"
+      ],
+      "perimetre": [],
+      "resume_court": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+      "date_ajout": "2026-12-04",
+      "date_maj": "2026-12-04",
       "resume_valide": false,
       "origine": "automatique"
     }
