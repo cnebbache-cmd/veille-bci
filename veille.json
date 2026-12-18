@@ -3,7 +3,7 @@
     "titre": "Veille reglementaire et juridique - Boetie Capital Invest",
     "schema_version": "1.0",
     "avertissement": "Ce fichier est le jeu de donnees de la plateforme de veille BCI. Les elements portant \"donnee_fictive\": true sont des EXEMPLES FICTIFS fournis uniquement pour demontrer la mise en page de la plateforme : ils doivent etre supprimes ou remplaces par de vrais elements avant toute utilisation en production. Ne jamais s'appuyer sur leur contenu pour une decision de conformite.",
-    "derniere_generation_automatique": "2026-12-12"
+    "derniere_generation_automatique": "2026-12-18"
   },
   "elements": [
     {
@@ -1498,6 +1498,188 @@
       "lien_source": "https://www.amf-france.org/fr/actualites-publications/actualites/lutte-contre-le-blanchiment-de-capitaux-et-financement-du-terrorisme-actualisation-des-analyses?at_medium=RSS feeds&at_campaign=Actualités&type=RSS",
       "date_ajout": "2026-12-12",
       "date_maj": "2026-12-12",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-DAF3E42E82",
+      "titre": "L'AMF publie la synthèse des enseignements de ses contrôles « SPOT » sur l'implication de la fonction de vérification de la conformité dans les processus transverses des banques privées",
+      "date_publication": "2026-12-18",
+      "autorite": "AMF",
+      "type_acte": null,
+      "domaines": [
+        "CIF / MiFID II",
+        "demarchage"
+      ],
+      "perimetre": [
+        "France"
+      ],
+      "resume_court": "Conformité Supervision L'AMF publie la synthèse des enseignements de ses contrôles « SPOT » sur l'implication de la fonction de vérification de la conformité dans les processus transverses des banques privées",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.amf-france.org/fr/actualites-publications/actualites/lamf-publie-la-synthese-des-enseignements-de-ses-controles-spot-sur-limplication-de-la-fonction-de?at_medium=RSS feeds&at_campaign=Actualités&type=RSS",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-C285CF2F37",
+      "titre": "Planned 2027 AML/CFT Data Collection",
+      "date_publication": "2026-12-17",
+      "autorite": "CSSF",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [
+        "Luxembourg"
+      ],
+      "resume_court": "The CSSF intends to collect the 2026 standardised AML/CFT data, both for AMLA and its own supervisory purposes, in a data collection campaign that will take place in two separate phases during the course of 2027.",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-66F38E5D75",
+      "titre": "EBA E-mail alert 16 December, 2026",
+      "date_publication": "2026-12-16",
+      "autorite": "EBA",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "EBA E-mail alert 16 December, 2026 Date 16/12/2026 Anonymous (not verified) Wed, 12/16/2026 - 17:00 News & Press The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.eba.europa.eu/node/20372",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-D99EDD069B",
+      "titre": "AMLA Call for interest: AMLA webinar of 13 January 2027 dedicated to blockchain analytics",
+      "date_publication": "2026-12-16",
+      "autorite": "CSSF",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [
+        "Luxembourg"
+      ],
+      "resume_court": "",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.cssf.lu/en/Document/amla-call-for-interest-amla-webinar-of-13-january-2027-dedicated-to-blockchain-analytics/",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-6FBC8C9549",
+      "titre": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+      "date_publication": "2026-12-16",
+      "autorite": "CSSF",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [
+        "Luxembourg"
+      ],
+      "resume_court": "",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.cssf.lu/en/Document/amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector/",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-36E07838AC",
+      "titre": "New Q&As available",
+      "date_publication": "2026-12-18",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "CIF / MiFID II",
+        "demarchage"
+      ],
+      "perimetre": [],
+      "resume_court": "New Q&As available 18 December 2026 MiFID - Secondary Markets Trade Repositories The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-FAB0E74EC1",
+      "titre": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "date_publication": "2026-12-18",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process 16 December 2026 Digital Finance and Innovation Joint Committee The three European Supervisory...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+      "date_ajout": "2026-12-18",
+      "date_maj": "2026-12-18",
       "resume_valide": false,
       "origine": "automatique"
     }
