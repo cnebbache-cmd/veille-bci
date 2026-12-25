@@ -3,7 +3,7 @@
     "titre": "Veille reglementaire et juridique - Boetie Capital Invest",
     "schema_version": "1.0",
     "avertissement": "Ce fichier est le jeu de donnees de la plateforme de veille BCI. Les elements portant \"donnee_fictive\": true sont des EXEMPLES FICTIFS fournis uniquement pour demontrer la mise en page de la plateforme : ils doivent etre supprimes ou remplaces par de vrais elements avant toute utilisation en production. Ne jamais s'appuyer sur leur contenu pour une decision de conformite.",
-    "derniere_generation_automatique": "2026-12-18"
+    "derniere_generation_automatique": "2026-12-25"
   },
   "elements": [
     {
@@ -1635,7 +1635,7 @@
     {
       "id": "AUTO-36E07838AC",
       "titre": "New Q&As available",
-      "date_publication": "2026-12-18",
+      "date_publication": "2026-12-25",
       "autorite": "ESMA",
       "type_acte": null,
       "domaines": [
@@ -1653,14 +1653,14 @@
       "procedures_impactees": [],
       "lien_source": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
       "date_ajout": "2026-12-18",
-      "date_maj": "2026-12-18",
+      "date_maj": "2026-12-25",
       "resume_valide": false,
       "origine": "automatique"
     },
     {
       "id": "AUTO-FAB0E74EC1",
       "titre": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "date_publication": "2026-12-18",
+      "date_publication": "2026-12-25",
       "autorite": "ESMA",
       "type_acte": null,
       "domaines": [
@@ -1679,7 +1679,184 @@
       "procedures_impactees": [],
       "lien_source": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
       "date_ajout": "2026-12-18",
-      "date_maj": "2026-12-18",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-11DDEEF020",
+      "titre": "CELEX:32026Q06684: Décision no 59/2026 du conseil exécutif de l’Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme établissant des règles internes au titre de l’article 25 du règlement (UE) 2018/1725 concernant les limitations de certains droits des personnes concernées dans le cadre d’analyses communes",
+      "date_publication": "2026-12-22",
+      "autorite": "EUR-Lex",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [],
+      "resume_court": "",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026Q06684",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-A5D25DB58B",
+      "titre": "EBA E-mail alert 22 December, 2026",
+      "date_publication": "2026-12-22",
+      "autorite": "EBA",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "EBA E-mail alert 22 December, 2026 Date 22/12/2026 Anonymous (not verified) Tue, 12/22/2026 - 17:00 News & Press ​The EBA consults on streamlining the prior permission process for reducing own funds and eligible...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.eba.europa.eu/node/20394",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-775F965EE0",
+      "titre": "Circular CSSF 26/921",
+      "date_publication": "2026-12-21",
+      "autorite": "CSSF",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [
+        "Luxembourg"
+      ],
+      "resume_court": "Repeal of Circular CSSF 24/854 relating to Guidelines for the collective investment sector on the AML/CFT Summary Report RC (“SRRC”)",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.cssf.lu/en/Document/circular-cssf-26-921/",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-AC03D6236E",
+      "titre": "CELEX:62025CA0203: Affaire C-203/25, Neo Group: Arrêt de la Cour (quatrième chambre) du 15 octobre 2026 (demande de décision préjudicielle de la Mokestinių ginčų komisija prie Lietuvos Respublikos Vyriausybės – Lituanie) – NEO GROUP UAB / Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos (Renvoi préjudiciel – Fiscalité – Directive 2011/96/UE – Régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents – Exonération de retenue à la source pour les dividendes distribués par une filiale résidente à une société mère non-résidente – Article 1er, paragraphes 2 et 3 – Disposition anti-abus – Montage non authentique – Étapes d’un montage – Chaîne d’opérations – Analyse objective de l’ensemble des faits et circonstances pertinents – Bénéficiaire effectif des dividendes – Avantage fiscal – Absence de pertinence de l’État membre ou de l’étape où cet avantage est obtenu – Élément subjectif – Démonstration de son existence à l’égard de l’un des participants à la chaîne d’opérations concernée – Principe de proportionnalité – Convention bilatérale visant à éviter les doubles impositions)",
+      "date_publication": "2026-12-20",
+      "autorite": "EUR-Lex",
+      "type_acte": null,
+      "domaines": [
+        "LCB-FT"
+      ],
+      "perimetre": [],
+      "resume_court": "",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CA0203",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-2A866AAFAA",
+      "titre": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close",
+      "date_publication": "2026-12-25",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "ESMA’s latest Spotlight on Markets newsletter brings 2026 to a close 23 December 2026 ESMA newsletter The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/esmas-latest-spotlight-markets-newsletter-brings-2026-close",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-B8027C0865",
+      "titre": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "date_publication": "2026-12-25",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "RGPD",
+        "SFDR / durabilite",
+        "prudentiel"
+      ],
+      "perimetre": [],
+      "resume_court": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation 22 December 2026 Board of Appeal The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
+      "resume_valide": false,
+      "origine": "automatique"
+    },
+    {
+      "id": "AUTO-2B95D6CDE5",
+      "titre": "ESMA publishes updated guidance on MiFIR transparency requirements",
+      "date_publication": "2026-12-25",
+      "autorite": "ESMA",
+      "type_acte": null,
+      "domaines": [
+        "CIF / MiFID II",
+        "demarchage"
+      ],
+      "perimetre": [],
+      "resume_court": "ESMA publishes updated guidance on MiFIR transparency requirements 21 December 2026 Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an...",
+      "explication_detaillee": "",
+      "analyse_impact_bci": "",
+      "priorite": "moyen",
+      "statut": "a_analyser",
+      "date_echeance": null,
+      "actions_a_mener": [],
+      "procedures_impactees": [],
+      "lien_source": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+      "date_ajout": "2026-12-25",
+      "date_maj": "2026-12-25",
       "resume_valide": false,
       "origine": "automatique"
     }
